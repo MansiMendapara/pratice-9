@@ -1,0 +1,73 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3037 >>
+stream
+0.04 0.1 0.22 rg 0 695 612 97 re f
+1 1 1 rg BT /F2 22 Tf 48 756 Td (MANSI MENDAPARA) Tj ET
+0.75 0.86 1 rg BT /F1 11 Tf 48 736 Td (Python Developer | Data Science | AI/ML Enthusiast) Tj ET
+0.88 0.93 1 rg BT /F1 9.5 Tf 48 718 Td (Rajkot, Gujarat  |  mendaparamansi45@gmail.com) Tj ET
+0.8 0.88 1 rg BT /F1 9 Tf 48 704 Td (GitHub: github.com/mansi-mendapara  |  LinkedIn: linkedin.com/in/mansi-mendapara) Tj ET
+0.15 0.39 0.92 rg BT /F2 11.5 Tf 48 664 Td (PROFILE SUMMARY) Tj ET
+0.82 0.87 0.94 RG 1 w 48 659 m 564 659 l S
+0.08 0.12 0.2 rg BT /F1 10 Tf 48 642 Td (MCA candidate at Atmiya University with a strong academic foundation in Computer Applications.) Tj ET
+0.08 0.12 0.2 rg BT /F1 10 Tf 48 627 Td (Focused on Python development, SQL, Data Analysis, Data Science, Machine Learning, Generative AI,) Tj ET
+0.08 0.12 0.2 rg BT /F1 10 Tf 48 612 Td (and AWS cloud fundamentals.) Tj ET
+0.15 0.39 0.92 rg BT /F2 11.5 Tf 48 580 Td (EDUCATION) Tj ET
+0.82 0.87 0.94 RG 1 w 48 575 m 564 575 l S
+0.08 0.12 0.2 rg BT /F2 10.5 Tf 48 556 Td (Master of Computer Applications \(MCA\)) Tj ET
+0.15 0.39 0.92 rg BT /F2 9.5 Tf 426 556 Td (Expected 2027  |  CGPA: 9.47) Tj ET
+0.28 0.34 0.43 rg BT /F1 9.8 Tf 48 541 Td (Atmiya University, Rajkot, Gujarat) Tj ET
+0.08 0.12 0.2 rg BT /F2 10.5 Tf 48 517 Td (Bachelor of Computer Applications \(BCA\)) Tj ET
+0.15 0.39 0.92 rg BT /F2 9.5 Tf 464 517 Td (2025  |  CGPA: 8.87) Tj ET
+0.28 0.34 0.43 rg BT /F1 9.8 Tf 48 502 Td (Saurashtra University, Rajkot, Gujarat) Tj ET
+0.15 0.39 0.92 rg BT /F2 11.5 Tf 48 470 Td (TECHNICAL SKILLS) Tj ET
+0.82 0.87 0.94 RG 1 w 48 465 m 564 465 l S
+0.08 0.12 0.2 rg BT /F2 10 Tf 48 446 Td (Programming & Querying:) Tj ET
+0.28 0.34 0.43 rg BT /F1 10 Tf 190 446 Td (Python, SQL) Tj ET
+0.08 0.12 0.2 rg BT /F2 10 Tf 48 429 Td (Data & AI/ML:) Tj ET
+0.28 0.34 0.43 rg BT /F1 10 Tf 190 429 Td (Data Analysis, Data Science, Machine Learning, Generative AI) Tj ET
+0.08 0.12 0.2 rg BT /F2 10 Tf 48 412 Td (Cloud Platform:) Tj ET
+0.28 0.34 0.43 rg BT /F1 10 Tf 190 412 Td (AWS) Tj ET
+0.15 0.39 0.92 rg BT /F2 11.5 Tf 48 380 Td (PROJECTS) Tj ET
+0.82 0.87 0.94 RG 1 w 48 375 m 564 375 l S
+0.08 0.12 0.2 rg BT /F2 10.5 Tf 48 356 Td (Customer Churn Prediction) Tj ET
+0.15 0.39 0.92 rg BT /F1 9.2 Tf 405 356 Td (Python  |  Data Science  |  ML) Tj ET
+0.28 0.34 0.43 rg BT /F1 9.8 Tf 58 340 Td (- Predictive modeling workflow to identify customers at risk of churning.) Tj ET
+0.28 0.34 0.43 rg BT /F1 9.8 Tf 58 325 Td (- Performed data preprocessing, exploratory data analysis, feature preparation,) Tj ET
+0.28 0.34 0.43 rg BT /F1 9.8 Tf 66 311 Td (and supervised classification modeling to support retention insights.) Tj ET
+0.15 0.39 0.92 rg BT /F2 11.5 Tf 48 277 Td (LINKS) Tj ET
+0.82 0.87 0.94 RG 1 w 48 272 m 564 272 l S
+0.08 0.12 0.2 rg BT /F1 9.8 Tf 48 255 Td (Email: mendaparamansi45@gmail.com) Tj ET
+0.08 0.12 0.2 rg BT /F1 9.8 Tf 48 240 Td (GitHub: https://github.com/mansi-mendapara) Tj ET
+0.08 0.12 0.2 rg BT /F1 9.8 Tf 48 225 Td (LinkedIn: https://linkedin.com/in/mansi-mendapara) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003340 00000 n 
+0000003410 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3485
+%%EOF
